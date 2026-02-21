@@ -20,5 +20,6 @@ M.Sc. **Artificial Intelligence for Industrial Applications** @ OTH Amberg-Weide
 
 ### 📫 Reach me
 - LinkedIn: https://www.linkedin.com/jesteenajose
-- Email: jesteenajose23@gmail.com
+
+### 🧠 Check out what I’m currently exploring
 - Microsoft Learn: https://learn.microsoft.com/en-gb/users/jesteenajose-1372/
