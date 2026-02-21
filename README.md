@@ -1,16 +1,18 @@
-## Hi there 👋
+## Hi, I’m Jesteena Jose 👋
+M.Sc. **Artificial Intelligence for Industrial Applications** @ OTH Amberg-Weiden (Germany) • Ex-Software Developer @ SOTI (2022–2024)
 
-<!--
-**JesteenaJose2000/JesteenaJose2000** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+### 🔭 Currently working on
+- **NLP/LLM pipelines + OCR** (retrieval + generation ideas, LoRA/Transformers)
+- **Personalization / decision-making** (contextual bandits, RL)
+- **Applied AI prototypes** that are testable and reproducible (clean workflow + evaluation)
 
-Here are some ideas to get you started:
+### 🧰 Tools I use
+**AI/Data:** Python, PyTorch, Transformers, NumPy, Pandas, Matplotlib, OCR (PaddleOCR)  
+**Backend/DB:** .NET, FastAPI, PostgreSQL, InfluxDB  
+**Frontend:** Angular, NgRx, TypeScript, JavaScript, HTML/CSS, React  
+**Dev:** GitHub, GitHub Actions, Jenkins, Jira, Postman
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### 📫 Reach me
+- LinkedIn: https://www.linkedin.com/jesteenajose
+- Email: jesteenajose23@gmail.com
+- Microsoft Learn: https://learn.microsoft.com/en-gb/users/jesteenajose-1372/
