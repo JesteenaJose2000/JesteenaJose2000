@@ -13,6 +13,7 @@ M.Sc. **Artificial Intelligence for Industrial Applications** @ OTH Amberg-Weide
 **Dev:** GitHub, GitHub Actions, Jenkins, Jira, Postman
 
 ### 🧩 Selected projects
+- **Information Analysis Assistant** - Python, LangChain, sentence-transformers, Neo4j, Ollama, Streamlit, Docker
 - **Quantum Circuit Extraction (NLP + OCR)** — MiniLM retrieval, FLAN + LoRA fine-tuning, PaddleOCR  
 - **Emotion-Aware Adaptive Learning System** — contextual bandit personalization + emotion cues (face & speech recognition)  
 - **Autonomous Robot Navigation (Webots/ROSbot)** — frontier exploration + A* planning  
